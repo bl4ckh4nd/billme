@@ -1,8 +1,10 @@
 name: E2E Nightly
 
 on:
-  schedule:
-    - cron: '30 2 * * *'
+  # Paused (Wave 1 CI cost optimization): failed 14/14 runs on ubuntu-latest in Setup pnpm.
+  # Re-enable after fixing Setup pnpm; manual dispatch stays available.
+  # schedule:
+  #   - cron: '30 2 * * *'
   workflow_dispatch:
 
 jobs:
